@@ -16,3 +16,4 @@ site/.astro/
 .claude/.review-stamped
 .claude/.fix-findings-active
 .claude/.session
+.claude/.release-pending
